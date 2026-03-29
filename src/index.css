@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap');
+
+:root {
+  --font-sans: 'Outfit', 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --text: #1b3a2a;
+  --muted: #5e7769;
+  --bg: #f2f9f5;
+  --card: rgba(255, 255, 255, 0.75); /* Glass base */
+  --border: rgba(255, 255, 255, 0.6);
+  --primary: #008744; /* Milco Highland inspired fresh green */
+  --primary-dark: #005f2e;
+  --secondary: #e0f2e9;
+  --accent: #f7b731; /* Golden accent */
+  --shadow-sm: 0 4px 6px -1px rgba(0, 50, 20, 0.05);
+  --shadow-md: 0 10px 15px -3px rgba(0, 50, 20, 0.08);
+  --shadow-lg: 0 20px 30px -5px rgba(0, 80, 30, 0.12);
+  --glass-blur: blur(16px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(224, 242, 233, 1) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(255, 255, 255, 1) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, rgba(200, 230, 210, 0.8) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, rgba(255, 255, 255, 1) 0px, transparent 50%);
+  background-attachment: fixed;
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+p {
+  margin: 0;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes floatAnim {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes pulseSoft {
+  0% { box-shadow: 0 0 0 0 rgba(0, 135, 68, 0.4); }
+  70% { box-shadow: 0 0 0 15px rgba(0, 135, 68, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(0, 135, 68, 0); }
+}
